@@ -1,4 +1,4 @@
-# SecureNet-Monitor - Setup Complete
+# SecureNet-Monitor 
 
 ## ✅ Installation Summary
 
